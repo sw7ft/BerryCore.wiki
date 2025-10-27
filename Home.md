@@ -12,6 +12,9 @@ Use the links below to navigate key areas of the project:
 
 - **[Install BerryCore on BlackBerry 10](https://github.com/sw7ft/BerryCore/wiki/Install-BerryCore-on-Blackberry-10)** – Step-by-step guide for installing BerryCore directly on BB10 devices.
 
+- **[Explore Compiled Packages](https://github.com/sw7ft/qnx-packages)** – Browse and download precompiled QNX userland and system packages maintained by the BerryCore project.
+
+
 ---
 
 ## 💖 Support Development
